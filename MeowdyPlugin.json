@@ -1,0 +1,23 @@
+{
+  "Author": "Dinzy",
+  "Name": "Meowdy Plugin",
+  "Punchline": "Shows an image when someone says Meowdy!",
+  "Description": "Displays a fun image overlay in the center of your screen for 2 seconds whenever someone says 'Meowdy' in any chat channel.",
+  "InternalName": "MeowdyPlugin",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "chat",
+    "fun",
+    "overlay"
+  ],
+  "DalamudApiLevel": 14,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "IconUrl": "",
+  "ImageUrls": [],
+  "DownloadLinkInstall": "",
+  "DownloadLinkTesting": "",
+  "DownloadLinkUpdate": ""
+}
